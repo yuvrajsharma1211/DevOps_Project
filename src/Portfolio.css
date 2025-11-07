@@ -1,0 +1,166 @@
+/* ---------- Global Styles ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 100%);
+  color: #333;
+}
+
+/* ---------- Page Structure ---------- */
+.portfolio-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.portfolio-header {
+  text-align: center;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  padding: 2rem 1rem;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.portfolio-header p {
+  font-weight: 300;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ---------- Main Container ---------- */
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* ---------- Form Card ---------- */
+.portfolio-form-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 360px;
+  transition: all 0.3s ease;
+}
+
+.portfolio-form-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4b0082;
+}
+
+.portfolio-form-card label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.portfolio-form-card input,
+.portfolio-form-card textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-form-card input:focus,
+.portfolio-form-card textarea:focus {
+  border-color: #6a5acd;
+  box-shadow: 0 0 8px rgba(106, 90, 205, 0.3);
+  outline: none;
+}
+
+.portfolio-form-card textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* ---------- Preview Card ---------- */
+.portfolio-preview-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 360px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.portfolio-preview-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-preview-card h2 {
+  color: #4b0082;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 30px;
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.profile-info p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.profile-info strong {
+  color: #4b0082;
+}
+
+/* ---------- Footer ---------- */
+.portfolio-footer {
+  text-align: center;
+  padding: 15px;
+  background: #f3f3f3;
+  font-size: 14px;
+  color: #666;
+  margin-top: auto;
+  border-top: 1px solid #ddd;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .portfolio-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .portfolio-form-card,
+  .portfolio-preview-card {
+    width: 90%;
+  }
+}
